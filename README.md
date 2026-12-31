@@ -21,6 +21,3 @@ Mostly working with **Python**, **C++**, and **Java**.
 ---
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=9so9&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=a1a1aa&icon_color=a1a1aa" height="150" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=9so9&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=a1a1aa" height="150" alt="langs" />
-</p>
